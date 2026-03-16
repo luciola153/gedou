@@ -1,0 +1,40 @@
+# STM32CubeIDE generated files
+.buildpath
+.cproject
+.project
+.settings/
+
+# Build outputs
+build/
+Debug/
+Release/
+*.elf
+*.map
+*.hex
+*.bin
+*.lst
+*.d
+*.o
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# CMSIS and HAL drivers (optional - keep if you want to share)
+# Drivers/CMSIS/
+# Drivers/STM32F4xx_HAL_Driver/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup
